@@ -52,4 +52,4 @@
 5. 資料完整性 PASS 只代表資料通過指定檢查，不代表策略有效或獲利。
 
 ## 5. 完整性資訊的限制
-本文件記錄凍結程序的驗收摘要。逐檔 SHA256、各標的列數與時間範圍的精確值，應以正式資料夾內的 `dataset_manifest.csv`、`dataset_manifest.json` 與 `SHA256SUMS.txt` 為準；本文件不重褄或猜測未列出的雜湊值。
+本文件記錄凍結程序的驗收摘要。逐檔 SHA256、各標的列數與時間範圍的精確值，應以正式資料夾內的 `dataset_manifest.csv`、`dataset_manifest.json` 與 `SHA256SUMS.txt` 為準；本文件不重抄或猜測未列出的雜湊值。
