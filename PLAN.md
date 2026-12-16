@@ -1,7 +1,7 @@
 # MRX 4H 研究總計畫
 
 - 版本：PLAN v1.0
-- 狀態：研究計畫建立；策略規格尚待確認
+- 狀態：研究文件初版已建立；策略規格與回測前細節尚待確認
 - 市場：Binance USD-M Futures
 - 週期：4H
 - 標的：BTCUSDT、ETHUSDT、SOLUSDT、XRPUSDT、TRXUSDT
@@ -47,7 +47,7 @@ Dataset v1.0 已凍結並通過完整性檢查。研究程式只能讀取，不�
 ## 5. 研究階段
 ### Stage 0：環境與規格鎖定
 - [x] Dataset v1.0 凍結與完整性驗收
-- [ ] 建立研究文件
+- [x] 建立研究文件
 - [ ] 完成 Route A、Route B 策略規格
 - [ ] 確認成交、持倉、資金配置與績效計算規則
 
